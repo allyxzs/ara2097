@@ -1,0 +1,4 @@
+[
+ {"name":"Magnetic drug carrier","mission":"drug-delivery","vesselUm":50,"robotNm":200,"propulsion":"magnetic","flowMmS":1,"doseBillions":10,"distanceMm":20},
+ {"name":"Acoustic clot worker","mission":"clot","vesselUm":1000,"robotNm":800,"propulsion":"acoustic","flowMmS":50,"doseBillions":1,"distanceMm":50}
+]
